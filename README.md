@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:6A00F4,100:00D4FF&text=Dhananjay%20Koli&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=CSBS%20Student%20%7C%20Aspiring%20Full%20Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" alt="Dhananjay Koli - CSBS Student and Aspiring Full Stack Developer banner" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:6A00F4,100:00D4FF&text=Dhananjay%20Koli&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=CSBS%20Student%20%7C%20Aspiring%20Full%20Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" alt="Dhananjay Koli - Aspiring Full Stack Developer banner" width="100%" />
 
 <a href="https://github.com/dhananjaykoli2403">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=620&height=45&lines=Building+Ideas+Into+Reality;Learning+Full+Stack+Development;Exploring+Data+Structures+%26+Algorithms;Growing+One+Commit+At+A+Time" alt="Animated typing text: Building ideas into reality, learning full stack development, exploring DSA, growing one commit at a time" />
