@@ -1,42 +1,159 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D1117,50:6A00F4,100:00D4FF&text=Dhananjay%20Koli&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Aspiring%20Full%20Stack%20Developer%20%7C%20SY%20B.Tech%20CSBS&descSize=17&descAlignY=60" alt="Dhananjay Koli, aspiring full stack developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:6A00F4,100:00D4FF&text=Dhananjay%20Koli&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=CSBS%20Student%20%7C%20Aspiring%20Full%20Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" alt="Dhananjay Koli - CSBS Student and Aspiring Full Stack Developer banner" width="100%" />
 
-<a href="https://www.linkedin.com/in/mr-dhananjay-koli-23809a34b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/dhananjaykoli2403">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=620&height=45&lines=Building+Ideas+Into+Reality;Learning+Full+Stack+Development;Exploring+Data+Structures+%26+Algorithms;Growing+One+Commit+At+A+Time" alt="Animated typing text: Building ideas into reality, learning full stack development, exploring DSA, growing one commit at a time" />
+</a>
+
+<br />
+
+<a href="https://www.linkedin.com/in/mr-dhananjay-koli-23809a34b/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect with Dhananjay Koli on LinkedIn" />
+</a>
+<a href="https://github.com/dhananjaykoli2403">
+  <img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=6A00F4" alt="Follow dhananjaykoli2403 on GitHub" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=dhananjaykoli2403&label=Profile%20Views&color=00BFFF&style=for-the-badge&labelColor=0D1117" alt="GitHub profile views counter" />
+
+<br />
+
+<p align="center">
+  <a href="#about"><b>About</b></a> &nbsp;•&nbsp;
+  <a href="#stack"><b>Tech Stack</b></a> &nbsp;•&nbsp;
+  <a href="#milestones"><b>Milestones</b></a> &nbsp;•&nbsp;
+  <a href="#analytics"><b>Analytics</b></a> &nbsp;•&nbsp;
+  <a href="#connect"><b>Connect</b></a>
+</p>
 
 </div>
 
-## 👨‍💻 About
+<br />
 
-Second-year Computer Science and Business Systems student who learns by building. Currently working on **C++, DSA and System Design**.
+<a name="about"></a>
+## 👨‍💻 About Me
 
-- 🏆 Runner-up, Hello World Hackathon
-- ⚡ Technical Head, ByteARQ KIT CSBS · NEC Associate, E-Cell KITCOEK
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
+**🎓 Education**
+- SY B.Tech, Computer Science and Business Systems
+
+**🌱 Currently Learning**
+- C++
+- Data Structures and Algorithms
+- System Design
+
+**💻 Technical Interests**
+- Full Stack Development
+- Building projects and exploring new technologies
+
+**🎯 Goal**
+- Become a skilled Software Developer
+
+</td>
+    <td width="50%" valign="top">
+
+**🏆 Achievement**
+- Runner-up, Hello World Hackathon
+
+**⚡ Leadership**
+- Technical Head, ByteARQ KIT CSBS
+- NEC Associate, E-Cell KITCOEK
+
+**🧭 Philosophy**
+> Learn continuously, build meaningful projects, contribute to open source and become a better software developer every day.
+
+</td>
+  </tr>
+</table>
+
+<br />
+
+<a name="stack"></a>
 ## 🛠️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,react,django,mysql,git,github" alt="C, C++, Java, JavaScript, HTML, CSS, React, Django, MySQL, Git, GitHub" />
-
-## 🚀 Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| 📡 [**RoomRadar**](https://github.com/Aditya-Aryan-6914/RoomRadar) | Tracks campus room and laboratory availability | Django |
-| ✅ **Habit Tracker** | Daily habit tracking with a weekly consistency view | |
-| 🧭 **MahaSafar** | AI-powered tourism application (concept) | |
-
-## 🌍 Open Source
-
-[![Merged PRs](https://img.shields.io/github/issues-search?query=author%3Adhananjaykoli2403%20type%3Apr%20is%3Amerged&label=Merged%20PRs&style=for-the-badge&color=6A00F4)](https://github.com/search?q=author%3Adhananjaykoli2403+type%3Apr+is%3Amerged&type=pullrequests)
-[![PRs to other repos](https://img.shields.io/github/issues-search?query=author%3Adhananjaykoli2403%20type%3Apr%20-user%3Adhananjaykoli2403&label=PRs%20to%20other%20repos&style=for-the-badge&color=00BFFF)](https://github.com/search?q=author%3Adhananjaykoli2403+type%3Apr+-user%3Adhananjaykoli2403&type=pullrequests)
-[![Issues opened](https://img.shields.io/github/issues-search?query=author%3Adhananjaykoli2403%20type%3Aissue&label=Issues%20opened&style=for-the-badge&color=0D1117)](https://github.com/search?q=author%3Adhananjaykoli2403+type%3Aissue&type=issues)
-
-## 📊 GitHub Activity
 
 <div align="center">
 
-<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Contributions over the last year" width="100%" />
-<img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="Commits, pull requests, issues and stars" width="49%" />
-<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Languages by commits" width="49%" />
+**Languages**<br />
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+
+**Frontend**<br />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+
+**Backend and Database**<br />
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+
+**Tools**<br />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+
+</div>
+
+<br />
+
+<a name="milestones"></a>
+## 🏅 Milestones
+
+- 🏆 **Runner-up**, Hello World Hackathon
+- ⚡ **Technical Head**, ByteARQ KIT CSBS
+- 👨‍💼 **NEC Associate**, E-Cell KITCOEK
+- 🌱 **Learning now:** C++, Data Structures and Algorithms, System Design
+
+<br />
+
+<a name="analytics"></a>
+## 📊 GitHub Analytics Dashboard
+
+<div align="center">
+
+<sub>⚡ Real-time widgets (rendered live by external services)</sub>
+
+<img src="https://github-readme-stats.vercel.app/api?username=dhananjaykoli2403&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=8A2BE2&text_color=C9D1D9&count_private=true&include_all_commits=true" alt="Dhananjay Koli GitHub statistics card" height="170" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=dhananjaykoli2403&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="GitHub trophies for dhananjaykoli2403" />
+
+</div>
+
+<!--ANALYTICS:START-->
+> 📡 **Charts are generated by GitHub Actions.** Run the **Update GitHub Analytics** workflow once from the repository's Actions tab and this section fills with your real data: overview, streaks, heatmap, monthly trend, weekly activity, language donut and stars comparison.
+<!--ANALYTICS:END-->
+
+### 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/dhananjaykoli2403/dhananjaykoli2403/output/snake.svg" alt="Animated snake eating through the GitHub contribution graph" width="100%" />
+
+<sub>Generated from my real contribution calendar by a GitHub Action (refreshed daily).</sub>
+
+</div>
+
+<br />
+
+<a name="connect"></a>
+## 🤝 Let's Connect
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/mr-dhananjay-koli-23809a34b/">
+  <img src="https://img.shields.io/badge/LinkedIn-Dhananjay%20Koli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Dhananjay Koli on LinkedIn" />
+</a>
+<a href="https://github.com/dhananjaykoli2403">
+  <img src="https://img.shields.io/badge/GitHub-dhananjaykoli2403-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=6A00F4" alt="dhananjaykoli2403 on GitHub" />
+</a>
+
+<br /><br />
+
+**Thanks for visiting my profile! 💙**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:00D4FF,50:6A00F4,100:0D1117&section=footer" alt="Footer wave" width="100%" />
 
 </div>
